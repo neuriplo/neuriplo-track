@@ -5,6 +5,8 @@
 
 C++ framework for multi-object tracking, integrating state-of-the-art tracking algorithms (SORT, ByteTrack, BoTSORT, OC-SORT, C-BIoU) with the [neuriplo-tasks](https://github.com/neuriplo/neuriplo-tasks) and [neuriplo](https://github.com/neuriplo/neuriplo) libraries for real-time object detection and tracking.
 
+> **Maturity: Tier 4 - Experimental / Showcase.** Maintained outside the Neuriplo release train and compatibility sets; see ADR 0016 in `neuriplo-platform`.
+
 ## Key Features
 
 - **Multiple Tracking Algorithms**: SORT, ByteTrack, BoTSORT, OC-SORT, and C-BIoU
