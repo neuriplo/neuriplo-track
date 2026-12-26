@@ -7,6 +7,14 @@ C++ framework for multi-object tracking, integrating state-of-the-art tracking a
 
 > **Maturity: Tier 4 - Experimental / Showcase.** Maintained outside the Neuriplo release train and compatibility sets; see ADR 0016 in `neuriplo-platform`.
 
+> **Use a tagged release when available.** This repository is still pre-release
+> and does not have a release tag yet. Until the first tag is published, pin the
+> exact commit recorded for it in the
+> [platform version matrix](https://github.com/neuriplo/neuriplo-platform/blob/main/versions.yaml)
+> rather than tracking a moving branch tip. Once tagging starts, always build
+> from a release tag (`main`, `master`, `develop`, and feature branches are
+> development snapshots).
+
 ## Key Features
 
 - **Multiple Tracking Algorithms**: SORT, ByteTrack, BoTSORT, OC-SORT, and C-BIoU
